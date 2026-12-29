@@ -18,6 +18,7 @@ These links always give the latest version. [How to install](#install) · [What'
 
 - **Workouts**: the trainer holds the target power, and the graph shows what comes next.
 - **Routes**: loops and famous climbs from real roads and elevation, on a 3D road. The trainer gets harder uphill.
+- **3D streets** (Windows, new): ride Paris 2024 Montmartre through its real streets. See [below](#3d-streets).
 - **Ghosts**: race your own best time.
 - **Strava replay**: turn your outdoor rides into routes and race your real effort.
 - **History**: totals, power records and medals.
@@ -29,7 +30,19 @@ These links always give the latest version. [How to install](#install) · [What'
 | ![Choosing a route](screenshots/routes.png) | ![Choosing a workout](screenshots/workouts.png) |
 | ![The details of a ride](screenshots/ride-details.png) | ![History, power records and medals](screenshots/history.png) |
 
-On a phone it works in landscape and upright:
+### 3D streets
+
+![Riding past the Place du Tertre in Montmartre, with its terraces and painters' stalls](screenshots/route-3d-streets.jpg)
+
+On Windows, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. The first is Paris 2024 Montmartre. Open it under **Routes** and press **Download**. There are two versions:
+- **Simple 3D** (27 MB), in flat colours, for most computers.
+- **Detailed 3D** (204 MB, with Simple 3D included), as in the picture, for a good graphics card.
+
+The app suggests the one that suits yours. You can change it, or go back to the usual road, under **View** on the route's page.
+
+### On a phone
+
+It works in landscape and upright:
 
 <p>
   <img src="screenshots/phone-route-ride.png" width="31%" alt="A route ride on a phone">
@@ -78,10 +91,10 @@ Download the new version and install it the same way. Your riders and rides are 
 
 Your profile and rides stay on your device, unless you link the rider to an [edfit.ca](https://edfit.ca) account or connect Strava.
 
-The app also downloads new routes and workouts from edfit.ca, and sends anonymous usage counts without a name or ID. Both can be turned off with **Updates and privacy** on the first screen, which says what is sent. Maps and roads come from Esri and OpenFreeMap, whose servers see which area is shown and your IP address, like any website.
+The app also downloads new routes and workouts from edfit.ca, and sends anonymous usage counts without a name or ID. On Windows it gets the list of 3D streets from GitHub, and the scenery itself when you ask for it. Both can be turned off with **Updates and privacy** on the first screen, which says what is sent. Maps and roads come from Esri and OpenFreeMap, whose servers see which area is shown and your IP address, like any website.
 
 ## Licences
 
-EDFIT Ride is free to use. Its source code isn't public. The open-source parts it uses, and their licences, are listed in [THIRD-PARTY-LICENCES.txt](../../releases/latest/download/THIRD-PARTY-LICENCES.txt). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Esri, HERE, Garmin; roads from [OpenFreeMap](https://openfreemap.org), © OpenMapTiles.
+EDFIT Ride is free to use. Its source code isn't public. The open-source parts it uses, and their licences, are listed in [THIRD-PARTY-LICENCES.txt](../../releases/latest/download/THIRD-PARTY-LICENCES.txt). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Esri, HERE, Garmin; roads from [OpenFreeMap](https://openfreemap.org), © OpenMapTiles. 3D streets of Paris: © Ville de Paris, © OpenStreetMap contributors and © Apur (all ODbL), © IGN (Licence Ouverte).
 
 EDFIT Ride is an independent app. It isn't made or endorsed by Strava, Zwift, Wahoo or Garmin.
