@@ -18,7 +18,7 @@ These links always give the latest version. [How to install](#install) · [What'
 
 - **Workouts**: the trainer holds the target power, and the graph shows what comes next.
 - **Routes**: loops and famous climbs from real roads and elevation, on a 3D road. The trainer gets harder uphill.
-- **3D streets** (Windows, new): ride Paris 2024 Montmartre through its real streets. See [below](#3d-streets).
+- **3D streets** (Windows and macOS): ride Paris 2024 Montmartre through its real streets. See [below](#3d-streets).
 - **Ghosts**: race your own best time.
 - **Strava replay**: turn your outdoor rides into routes and race your real effort.
 - **History**: totals, power records and medals.
@@ -34,11 +34,13 @@ These links always give the latest version. [How to install](#install) · [What'
 
 ![Riding past the Place du Tertre in Montmartre, with its terraces and painters' stalls](screenshots/route-3d-streets.jpg)
 
-On Windows, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. The first is Paris 2024 Montmartre. Open it under **Routes** and press **Download**. There are two versions:
+On Windows and macOS, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. The first is Paris 2024 Montmartre. Open it under **Routes** and press **Download**. There are two versions:
 - **Simple 3D** (27 MB), in flat colours, for most computers.
 - **Detailed 3D** (204 MB, with Simple 3D included), as in the picture, for a good graphics card.
 
-The app suggests the one that suits yours. You can change it, or go back to the usual road, under **View** on the route's page.
+The app suggests the one that suits yours. On a Mac with an M1, Simple 3D runs best. You can change it, or go back to the usual road, under **View** on the route's page.
+
+After the ride, the app takes up to five pictures of it: the hardest climb, a lap or power medal, the finish and the sights you passed. They stay on your computer. **Open folder** on the ride's page shows them, with an image of the ride to share.
 
 ### On a phone
 
@@ -91,7 +93,7 @@ Download the new version and install it the same way. Your riders and rides are 
 
 Your profile and rides stay on your device, unless you link the rider to an [edfit.ca](https://edfit.ca) account or connect Strava.
 
-The app also downloads new routes and workouts from edfit.ca, and sends anonymous usage counts without a name or ID. On Windows it gets the list of 3D streets from GitHub, and the scenery itself when you ask for it. Both can be turned off with **Updates and privacy** on the first screen, which says what is sent. Maps and roads come from Esri and OpenFreeMap, whose servers see which area is shown and your IP address, like any website.
+The app also downloads new routes and workouts from edfit.ca, and sends anonymous usage counts without a name or ID. On Windows and macOS it gets the list of 3D streets from GitHub, and the scenery itself when you ask for it. Both can be turned off with **Updates and privacy** on the first screen, which says what is sent. Maps and roads come from Esri and OpenFreeMap, whose servers see which area is shown and your IP address, like any website.
 
 ## Licences
 
