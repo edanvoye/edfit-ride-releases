@@ -36,7 +36,7 @@ These links always give the latest version. [How to install](#install) · [What'
 
 On Windows and macOS, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. There are two so far:
 - **Paris 2024 Montmartre**, by day, up to the Sacré-Cœur and its cobbled lanes.
-- **Paris at Sunset**, 26.6 km past the Champs-Élysées, the Eiffel Tower, the Seine, the Louvre and Notre-Dame.
+- **Paris at Sunset**, 26.4 km past the Champs-Élysées, the Eiffel Tower, the Seine, the Louvre and Notre-Dame.
 
 Open one under **Routes** and press **Download**. Each comes in two versions:
 - **Simple 3D** (27 to 32 MB), in flat colours, for most computers.
