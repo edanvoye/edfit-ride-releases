@@ -18,7 +18,7 @@ These links always give the latest version. [How to install](#install) · [What'
 
 - **Workouts**: the trainer holds the target power, and the graph shows what comes next.
 - **Routes**: loops and famous climbs from real roads and elevation, on a 3D road. The trainer gets harder uphill.
-- **3D streets** (Windows and macOS): ride Paris 2024 Montmartre through its real streets. See [below](#3d-streets).
+- **3D streets** (Windows and macOS): ride Paris 2024 Montmartre and Paris at Sunset through their real streets. See [below](#3d-streets).
 - **Ghosts**: race your own best time.
 - **Strava replay**: turn your outdoor rides into routes and race your real effort.
 - **History**: totals, power records and medals.
@@ -34,9 +34,13 @@ These links always give the latest version. [How to install](#install) · [What'
 
 ![Riding past the Place du Tertre in Montmartre, with its terraces and painters' stalls](screenshots/route-3d-streets.jpg)
 
-On Windows and macOS, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. The first is Paris 2024 Montmartre. Open it under **Routes** and press **Download**. There are two versions:
-- **Simple 3D** (27 MB), in flat colours, for most computers.
-- **Detailed 3D** (204 MB, with Simple 3D included), as in the picture, for a good graphics card.
+On Windows and macOS, routes marked **3D streets** can be ridden through their real surroundings, made from open map data. There are two so far:
+- **Paris 2024 Montmartre**, by day, up to the Sacré-Cœur and its cobbled lanes.
+- **Paris at Sunset**, 26.6 km past the Champs-Élysées, the Eiffel Tower, the Seine, the Louvre and Notre-Dame.
+
+Open one under **Routes** and press **Download**. Each comes in two versions:
+- **Simple 3D** (27 to 32 MB), in flat colours, for most computers.
+- **Detailed 3D** (204 MB for Montmartre, 392 MB for Paris at Sunset, with Simple 3D included), as in the picture, for a good graphics card.
 
 The app suggests the one that suits yours. On a Mac with an M1, Simple 3D runs best. You can change it, or go back to the usual road, under **View** on the route's page.
 
